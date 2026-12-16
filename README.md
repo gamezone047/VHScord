@@ -29,13 +29,23 @@ Connect your VCR to a compatible USB or PCIe video capture device. VHScord opens
 1. **Run the launcher.** Choose an installation folder and confirm the full path. The launcher downloads and verifies the app and its libraries. Complete the Microsoft Visual C++ prompt if it appears.
 2. **Choose your inputs.** Preview stays on while you change inputs. Choose the video device, audio source and capture mode directly. The picture may pause briefly while the driver reconnects. For the yellow RCA video cable, choose Composite if your adapter offers that setting.
 3. **Play the tape.** Turn on **Monitor audio** to listen. Check the picture and audio meters, then choose a recording profile and output folder. Select **Edit as Custom** to adjust encoder settings.
-4. **Record a short test.** Press **F9** to start and **F10** to stop. Double-click the clip in **Recording history** to check playback before recording the whole tape.
+4. **Record a short test.** Press **F9** to start and **F10** to stop. Check playback in the editor before recording the whole tape.
+
+## Split a tape into episodes
+
+When a recording finishes, **Edit recording** opens automatically. Choose **Back to capture** if you just want to keep the full recording. To edit an existing MKV or MP4 recording, choose **Edit…** on the toolbar or right-click it in **Recording history**.
+
+1. **Mark the episodes.** Play the recording or drag the timeline to the start of the second episode. Choose **Split here**. Repeat at the start of each following episode. Three splits give you four clips.
+2. **Fine-tune the cuts.** Use the frame and second buttons or enter a time. Select a clip and use **Set start** or **Set end** to trim it. Uncheck sections you want to skip.
+3. **Name and save.** Double-click the filenames, choose a folder and select **Export 4 clips**. Use **Open folder** to find the separate MKV files.
+
+The original recording stays intact. Export re-encodes each clip for precise cuts. Lossless FFV1 preserves interlaced video and can create large files. Progressive recordings also offer a smaller 10-bit option. Export before closing the editor to keep your work. If the recorder split a tape across several files, choose each part and export it separately.
 
 ## Launching and updating
 
 Keep **VHScord-Launcher.exe** on your desktop and install VHScord on any writable drive. The launcher remembers the folder for your Windows account. Hold **Shift** while opening the launcher to choose a different location. Selecting a new folder leaves your old installation in place.
 
-When a verified update is ready, VHScord asks before restarting. **Install now** applies the update and reopens the app. **Later** keeps your current version, even when you exit. Use the update button on the toolbar to return to the prompt. If you are recording, the prompt waits until the file is finalised.
+When a verified update is ready, VHScord asks before restarting. **Install now** applies the update and reopens the app. **Later** keeps your current version, even when you exit. Use the update button on the toolbar to return to the prompt. If you are recording or editing, the prompt waits until you return to capture.
 
 Already using v0.2.1? That version installs the update on exit when automatic updates are enabled. Download the latest launcher separately to get the folder picker.
 
