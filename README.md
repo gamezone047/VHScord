@@ -26,9 +26,17 @@ Connect your VCR to a compatible USB or PCIe video capture device. VHScord opens
 
 ## Your first recording
 
-1. **Run the launcher.** You only need the one EXE. The first launch downloads and verifies VHScord and its dependencies. Complete the Microsoft Visual C++ prompt if it appears.
+1. **Run the launcher.** Choose an installation folder and confirm the full path. The launcher downloads and verifies the app and its libraries. Complete the Microsoft Visual C++ prompt if it appears.
 2. **Choose your inputs.** Close preview to change the video device or audio source, then reopen it. For the yellow RCA video cable, choose Composite if your adapter offers that setting.
 3. **Play the tape.** Turn on **Monitor audio** to listen. Check the picture and audio meters, then choose a recording profile and output folder.
 4. **Record a short test.** Press **F9** to start and **F10** to stop. Double-click the clip in **Recording history** to check playback before recording the whole tape.
 
-VHScord runs offline after setup. Recordings stay on your PC. You can manage automatic updates and startup preview in **Settings**.
+## Launching and updating
+
+Keep **VHScord-Launcher.exe** on your desktop and install VHScord on any writable drive. The launcher remembers the folder for your Windows account. Hold **Shift** while opening the launcher to choose a different location. Selecting a new folder leaves your old installation in place.
+
+When a verified update is ready, VHScord asks before restarting. **Install now** applies the update and reopens the app. **Later** keeps your current version, even when you exit. Use the update button on the toolbar to return to the prompt. If you are recording, the prompt waits until the file is finalised.
+
+Already using v0.2.1? That version installs the update on exit when automatic updates are enabled. Download the latest launcher separately to get the folder picker.
+
+VHScord runs offline after setup. Recordings stay on your PC. You can manage update checks and startup preview in **Settings**.
