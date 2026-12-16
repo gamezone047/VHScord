@@ -27,8 +27,8 @@ Connect your VCR to a compatible USB or PCIe video capture device. VHScord opens
 ## Your first recording
 
 1. **Run the launcher.** Choose an installation folder and confirm the full path. The launcher downloads and verifies the app and its libraries. Complete the Microsoft Visual C++ prompt if it appears.
-2. **Choose your inputs.** Close preview to change the video device or audio source, then reopen it. For the yellow RCA video cable, choose Composite if your adapter offers that setting.
-3. **Play the tape.** Turn on **Monitor audio** to listen. Check the picture and audio meters, then choose a recording profile and output folder.
+2. **Choose your inputs.** Preview stays on while you change inputs. Choose the video device, audio source and capture mode directly. The picture may pause briefly while the driver reconnects. For the yellow RCA video cable, choose Composite if your adapter offers that setting.
+3. **Play the tape.** Turn on **Monitor audio** to listen. Check the picture and audio meters, then choose a recording profile and output folder. Select **Edit as Custom** to adjust encoder settings.
 4. **Record a short test.** Press **F9** to start and **F10** to stop. Double-click the clip in **Recording history** to check playback before recording the whole tape.
 
 ## Launching and updating
@@ -39,4 +39,4 @@ When a verified update is ready, VHScord asks before restarting. **Install now**
 
 Already using v0.2.1? That version installs the update on exit when automatic updates are enabled. Download the latest launcher separately to get the folder picker.
 
-VHScord runs offline after setup. Recordings stay on your PC. You can manage update checks and startup preview in **Settings**.
+VHScord runs offline after setup. Recordings stay on your PC. Input settings lock during a recording or performance test and unlock when the file is finalised. You can manage update checks in **Settings**.
