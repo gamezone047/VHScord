@@ -49,7 +49,11 @@ Connect your VCR to a compatible USB or PCIe video capture device. VHScord opens
 
 ## Recordings gallery
 
-Open **Recordings** and click a thumbnail to edit. The gallery lists original recordings and excludes edited exports. Right-click a recording and choose **Remove from gallery** to hide it without deleting the file. **Add files** restores a hidden original or adds a moved or renamed MKV or MP4. Older entries without a capture filename or recording log may need to be added again.
+Open **Recordings** and click a thumbnail to edit. The gallery lists original recordings and excludes edited exports. Older entries without a capture filename or recording log may need to be added again.
+
+Click the **trash icon** in the top-right corner of a thumbnail to remove it from **Recordings**. The video file stays on disk. You can also select a recording with the keyboard and press **Delete**, or right-click and choose **Remove from gallery**.
+
+Use **Undo removal** above the thumbnails to bring back the last recording. Use **Add files** to restore an earlier removal. Removals persist across refreshes and restarts, even if the diagnostic log is unavailable.
 
 ## Editor shortcuts
 
