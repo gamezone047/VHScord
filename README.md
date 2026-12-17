@@ -31,6 +31,16 @@ Connect your VCR to a compatible USB or PCIe video capture device. VHScord opens
 3. **Play the tape.** Turn on **Monitor audio** to listen. Check the picture and audio meters, then choose a recording profile and output folder. Select **Edit as Custom** to adjust encoder settings.
 4. **Record a short test.** Press **F9** to start and **F10** to stop. Check playback in the editor before recording the whole tape.
 
+## Recordings gallery
+
+Open **Recordings** next to **Live capture** and click a thumbnail to edit that video. Search by filename, or right-click to play it externally or open its folder. The gallery uses saved history and finds older VHScord captures in the output folder and folders linked to that history. Use **Add files** for moved or renamed MKV and MP4 files. Thumbnails are generated locally.
+
+## Correct audio sync
+
+In the editor, enter an **Audio offset** in milliseconds and press Enter. If speech comes after the lips move, try **−100 ms** to bring it forward. If speech comes first, try **+100 ms** to delay it. Press **Play** to check the timing or **Reset** to return to zero.
+
+Export to save the correction in a new file. The offset applies to every selected clip from the current recording. Video timing stays fixed. Where the shifted audio runs past the start or end of the source, VHScord fills the gap with silence. The original recording stays intact.
+
 ## Split a tape into episodes
 
 When a recording finishes, **Edit recording** opens automatically. Choose **Back to capture** if you just want to keep the full recording. To edit an existing MKV or MP4 recording, choose **Edit…** on the toolbar or right-click it in **Recording history**.
