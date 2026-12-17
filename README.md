@@ -47,6 +47,12 @@ Connect your VCR to a compatible USB or PCIe video capture device. VHScord opens
 
 **Audio offset · All clips** applies one adjustment to the whole timeline, even after splitting it. Press **Set** to listen. The original recording stays intact.
 
+## Support VHScord
+
+The yellow [Buy Me a Coffee](https://buymeacoffee.com/vfxeugene) button is beside the Live capture and Recordings tabs. It opens the creator’s page in your browser only when clicked.
+
+After a successful export, VHScord shows one optional reminder for the whole batch. Choose **Not now** to dismiss it or check **Don't show again** to turn it off. You can turn it back on under **Settings → After export → Show donation reminder**.
+
 ## Recordings gallery
 
 Open **Recordings** and click a thumbnail to edit. The gallery lists original recordings and excludes edited exports. Older entries without a capture filename or recording log may need to be added again.
