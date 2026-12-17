@@ -35,9 +35,25 @@ Connect your VCR to a compatible USB or PCIe video capture device. VHScord opens
 
 Open **Recordings** next to **Live capture** and click a thumbnail to edit that video. Search by filename, or right-click to play it externally or open its folder. The gallery uses saved history and finds older VHScord captures in the output folder and folders linked to that history. Use **Add files** for moved or renamed MKV and MP4 files. Thumbnails are generated locally.
 
+## Editor shortcuts
+
+| Key | Action |
+| --- | --- |
+| **J** | Play backward or stop |
+| **K** or **Space** | Stop either direction or play forward |
+| **L** | Play forward or stop |
+| **Ctrl+X** | Split at the playhead |
+| **[** | Set the selected clip’s start |
+| **]** | Set the selected clip’s end |
+| **Ctrl+Z** | Undo the last edit |
+
+Undo steps back through up to 50 splits, trims, joins, renames, export selections and audio offsets per recording while the editor is open. It leaves exported files intact. When you edit text, **Ctrl+X** cuts text and **Ctrl+Z** undoes typing.
+
+Press **J** or **L** to switch direction while playing. Stopping keeps the playhead in place. Press **J** at the start to play from the end. Clear **Audio** for silent playback. You can still type these keys in clip names and paths.
+
 ## Correct audio sync
 
-In the editor, enter an **Audio offset** in milliseconds and press Enter. If speech comes after the lips move, try **−100 ms** to bring it forward. If speech comes first, try **+100 ms** to delay it. Press **Play** to check the timing or **Reset** to return to zero.
+Move the playhead to a clear sound cue. Enter an **Audio offset** in milliseconds and click **Set** beside **Reset**. This turns on audio and plays forward from the playhead with the correction. If speech comes after the lips move, try **−100 ms** to bring it forward. If speech comes first, try **+100 ms** to delay it. **Reset** returns to zero.
 
 Export to save the correction in a new file. The offset applies to every selected clip from the current recording. Video timing stays fixed. Where the shifted audio runs past the start or end of the source, VHScord fills the gap with silence. The original recording stays intact.
 
