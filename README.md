@@ -31,9 +31,25 @@ Connect your VCR to a compatible USB or PCIe video capture device. VHScord opens
 3. **Play the tape.** Turn on **Monitor audio** to listen. Check the picture and audio meters, then choose a recording profile and output folder. Select **Edit as Custom** to adjust encoder settings.
 4. **Record a short test.** Press **F9** to start and **F10** to stop. Check playback in the editor before recording the whole tape.
 
+## Lossless capture and faster exports
+
+**Archival lossless** is now the default recording profile. It saves FFV1 video and FLAC audio in MKV. Check free disk space before recording a full tape. On upgrade, VHScord selects Archival for built-in presets and keeps Custom settings. You can switch profiles at any time.
+
+| Editor format | Best use |
+| --- | --- |
+| **MP4 · High quality** (default) | Share exact cuts on PCs, phones and TVs. Progressive H.264 and AAC, targeting 4.5 Mbps video and 192 kbps audio. |
+| **MP4 · Compact** | Smaller files. Targets 2.4 Mbps video and 160 kbps audio, roughly 96 MB per five minutes. |
+| **MKV · Fast copy** | Keep the original video packets and process only the audio. Review any keyframe adjustments before export. |
+| **MKV · Lossless** | Exact cuts with FFV1 and FLAC, preserving interlacing. |
+| **MKV · 10-bit** | Progressive video encoded on the CPU with lossless audio. |
+
+**Use GPU when available** is on by default for MP4. VHScord tests NVIDIA NVENC, Intel Quick Sync and AMD AMF and uses the CPU if needed. The progress line shows the encoder. Both MP4 modes are lossy. Size and visual quality vary with tape noise and motion.
+
+**Audio offset · All clips** applies one adjustment to the whole timeline, even after splitting it. Press **Set** to listen. The original recording stays intact.
+
 ## Recordings gallery
 
-Open **Recordings** next to **Live capture** and click a thumbnail to edit that video. Search by filename, or right-click to play it externally or open its folder. The gallery uses saved history and finds older VHScord captures in the output folder and folders linked to that history. Use **Add files** for moved or renamed MKV and MP4 files. Thumbnails are generated locally.
+Open **Recordings** and click a thumbnail to edit. The gallery lists original recordings and excludes edited exports. Right-click a recording and choose **Remove from gallery** to hide it without deleting the file. **Add files** restores a hidden original or adds a moved or renamed MKV or MP4. Older entries without a capture filename or recording log may need to be added again.
 
 ## Editor shortcuts
 
@@ -63,9 +79,9 @@ When a recording finishes, **Edit recording** opens automatically. Choose **Back
 
 1. **Mark the episodes.** Play the recording or drag the timeline to the start of the second episode. Choose **Split here**. Repeat at the start of each following episode. Three splits give you four clips.
 2. **Fine-tune the cuts.** Use the frame and second buttons or enter a time. Select a clip and use **Set start** or **Set end** to trim it. Uncheck sections you want to skip.
-3. **Name and save.** Double-click the filenames, choose a folder and select **Export 4 clips**. Use **Open folder** to find the separate MKV files.
+3. **Name and save.** Double-click the filenames, choose a folder and select **Export 4 clips**. Use **Open folder** to find your exported clips.
 
-The original recording stays intact. Export re-encodes each clip for precise cuts. Lossless FFV1 preserves interlaced video and can create large files. Progressive recordings also offer a smaller 10-bit option. Export before closing the editor to keep your work. If the recorder split a tape across several files, choose each part and export it separately.
+The original recording stays intact. All export modes except Fast copy use exact timeline cuts. Fast copy leaves the timeline unchanged. Export before closing the editor to keep your work. If the recorder split a tape across several files, choose each part and export it separately.
 
 ## Launching and updating
 
